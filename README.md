@@ -1,1 +1,2 @@
-# Sosa-music
+# Cloud Music — test CarPlay
+Pubblicare tutti i file di questa cartella nella radice di un repository pubblico GitHub. In Settings > Pages scegliere Deploy from a branch, main, / (root), Save. Aprire il link Pages da Safari su iPhone. Avviare una traccia e provare CarPlay da fermi: audio, copertina, titolo, avanti/indietro dal volante, schermo bloccato, passaggio automatico alla traccia successiva. Le tre tracce sintetiche sono originali e pubblicabili. Non caricare la propria musica privata nel repository. Nessun service worker o salvataggio audio persistente implementato; il browser può comunque usare cache temporanee. Il prototipo non accede a Google Drive e non è stato collaudato su iPhone o CarPlay.
